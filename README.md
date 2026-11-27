@@ -15,6 +15,7 @@ I build things around large language models: LLM platforms and gateways, agents 
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat&logo=anthropic&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat&logo=huggingface&logoColor=black)
 ![vLLM](https://img.shields.io/badge/vLLM-30A2FF?style=flat)
+![SGLang](https://img.shields.io/badge/SGLang-F5A623?style=flat)
 ![LiteLLM](https://img.shields.io/badge/LiteLLM-1E293B?style=flat)
 ![MCP](https://img.shields.io/badge/MCP-000000?style=flat&logo=modelcontextprotocol&logoColor=white)
 ![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat&logo=qdrant&logoColor=white)
